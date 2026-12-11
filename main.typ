@@ -21,7 +21,7 @@
 
 #set heading(numbering: "1.1")
 #set heading(supplement: none)
-#block(height: 540pt, columns(2, gutter: 8pt, outline()))
+#block(height: 530pt, columns(2, gutter: 8pt, outline()))
 
 #show heading: it => {
   block(
